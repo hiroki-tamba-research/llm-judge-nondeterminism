@@ -1,7 +1,22 @@
-{
-  "tdm": {
-    "policy": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "reservation": 1,
-    "contact": "contact@tamba-research.academy"
+[
+  {
+    "location": "/README.md",
+    "tdm-reservation": 1
+  },
+  {
+    "location": "/NOTE.md",
+    "tdm-reservation": 1
+  },
+  {
+    "location": "/NOTE.pdf",
+    "tdm-reservation": 1
+  },
+  {
+    "location": "/CHANGELOG.md",
+    "tdm-reservation": 1
+  },
+  {
+    "location": "/data/",
+    "tdm-reservation": 1
   }
-}
+]

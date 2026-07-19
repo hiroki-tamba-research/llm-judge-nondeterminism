@@ -74,21 +74,19 @@ pin. See [`CHANGELOG.md`](CHANGELOG.md).
 ## License
 
 - Code (`src/`, `tools/`): MIT — see [`LICENSE`](LICENSE).
-- Prose (`NOTE.md`, `NOTE.pdf`, this README, `CHANGELOG.md`) and data (`data/*.json`): CC-BY-NC-ND-4.0.
+- Prose (`NOTE.md`, `NOTE.pdf`, this README, and `CHANGELOG.md`) and data (`data/*.json`) are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
-For commercial use, derivative works, integration into commercial products, or inclusion in training datasets, a separate written license is required. Contact: contact@tamba-research.academy
+A separate written license is required for commercial use of the CC-licensed materials, distribution of adapted versions, incorporation of those materials into commercial products, or inclusion in training datasets.
 
-This work is reserved against TDM per EU DSM Directive Article 4(3). See `.well-known/tdmrep.json`.
+For the avoidance of doubt, these additional requirements do not restrict uses of the MIT-licensed code that are permitted by the MIT License.
 
-## arXiv Submission Status
+To the extent permitted by applicable law, text and data mining rights in the CC-licensed materials are expressly reserved under Article 4(3) of [Directive (EU) 2019/790](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0790).
 
-This paper is ready for arXiv submission to **cs.AI** (Artificial Intelligence). As an independent researcher without institutional affiliation, I need endorsement from an existing arXiv author to submit.
+Repository-local machine-readable reservation notice: [`.well-known/tdmrep.json`](.well-known/tdmrep.json).
 
-If you are an endorsed author in any cs.* category and willing to help, the endorsement code is: **V6FVHF**
+For commercial or TDM licensing, contact: [contact@tamba-research.academy](mailto:contact@tamba-research.academy).
 
-[How arXiv endorsement works](https://info.arxiv.org/help/endorsement.html)
-
-### Author credentials
+## Author credentials
 
 - **inspect_ai** — [PR #4170](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4170) (merged): grader generation config and reproducible grading documentation, approved by JJ Allaire
 - **EU AI Act Article 6** consultation submission ([DOI: 10.5281/zenodo.20605168](https://doi.org/10.5281/zenodo.20605168))

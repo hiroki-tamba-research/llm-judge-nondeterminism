@@ -1,0 +1,6 @@
+run_id,item_id,n_calls,n_counted,n_C,n_I,n_model_refusal,n_param_rejected,split_flag,entropy_index,split_share
+runA,item-1,4,4,4,0,0,0,0,0.000000,0.000000
+runA,item-2,4,4,2,2,0,0,1,1.000000,0.500000
+runA,item-3,4,4,1,3,0,0,1,0.811278,0.250000
+runA,item-4,4,2,0,2,1,0,0,0.000000,0.000000
+runB,item-1,2,0,0,0,0,2,,,

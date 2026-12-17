@@ -1,0 +1,2522 @@
+{
+ "source": "Tamba, 'Necessary, Not Sufficient, and No Longer Available: Grader Non-Determinism After the Withdrawal of Sampling Controls', arXiv:2606.26185, TeX source of the revision dated November 2026",
+ "note": "Rows of the three item tables were matched to item_id by domain and by the opening words of the question as printed. Where two pool items share a question, the one listed in the survivors files under data/source_records was taken.",
+ "checks": [
+  {
+   "id": "entropy/seven-jun__gpt-4o__default__run1/N",
+   "where": "Table tab:entropy, row 'gpt-4o | default (temperature unset) (run~1)'",
+   "paper": 20
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__default__run1/calls",
+   "where": "Table tab:entropy, row 'gpt-4o | default (temperature unset) (run~1)'",
+   "paper": 140
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__default__run1/flipping",
+   "where": "Table tab:entropy, row 'gpt-4o | default (temperature unset) (run~1)'",
+   "paper": 4
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__default__run1/mean_H",
+   "where": "Table tab:entropy, row 'gpt-4o | default (temperature unset) (run~1)'",
+   "paper": 0.362
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run2/N",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run2/calls",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run2/flipping",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0 (run~2)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run2/mean_H",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0 (run~2)'",
+   "paper": 0.282
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.1__run2/N",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.1 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.1__run2/calls",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.1 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.1__run2/flipping",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.1 (run~2)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.1__run2/mean_H",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.1 (run~2)'",
+   "paper": 0.282
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__default__run1/N",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | default (temperature unset) (run~1)'",
+   "paper": 20
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__default__run1/calls",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | default (temperature unset) (run~1)'",
+   "paper": 140
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__default__run1/flipping",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | default (temperature unset) (run~1)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__default__run1/mean_H",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | default (temperature unset) (run~1)'",
+   "paper": 0.242
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.5__run2/N",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.5 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.5__run2/calls",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.5 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.5__run2/flipping",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.5 (run~2)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0_top_p0.5__run2/mean_H",
+   "where": "Table tab:entropy, row 'gpt-4o-2024-08-06 | temperature=0, top_p=0.5 (run~2)'",
+   "paper": 0.229
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.6-sol__no_param_n50/N",
+   "where": "Table tab:entropy, row 'gpt-5.6-sol | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.6-sol__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'gpt-5.6-sol | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.6-sol__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'gpt-5.6-sol | no parameter sent'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.6-sol__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'gpt-5.6-sol | no parameter sent'",
+   "paper": 0.218
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run1/N",
+   "where": "Table tab:entropy, row 'gpt-4o | temperature=0 (run~1)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run1/calls",
+   "where": "Table tab:entropy, row 'gpt-4o | temperature=0 (run~1)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run1/flipping",
+   "where": "Table tab:entropy, row 'gpt-4o | temperature=0 (run~1)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-jun__gpt-4o__temp0__run1/mean_H",
+   "where": "Table tab:entropy, row 'gpt-4o | temperature=0 (run~1)'",
+   "paper": 0.206
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run1/N",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~1)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run1/calls",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~1)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run1/flipping",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~1)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run1/mean_H",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~1)'",
+   "paper": 0.17
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-terra__no_param_n50/N",
+   "where": "Table tab:entropy, row 'gpt-6.1-terra | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-terra__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'gpt-6.1-terra | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-terra__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'gpt-6.1-terra | no parameter sent'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-terra__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'gpt-6.1-terra | no parameter sent'",
+   "paper": 0.129
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-7__no_param_n50/N",
+   "where": "Table tab:entropy, row 'claude-opus-4-7 | no parameter sent (12~Nov)'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-7__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'claude-opus-4-7 | no parameter sent (12~Nov)'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-7__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'claude-opus-4-7 | no parameter sent (12~Nov)'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-7__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'claude-opus-4-7 | no parameter sent (12~Nov)'",
+   "paper": 0.114
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0_top_k1__run2/N",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0, top_k=1 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0_top_k1__run2/calls",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0, top_k=1 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0_top_k1__run2/flipping",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0, top_k=1 (run~2)'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0_top_k1__run2/mean_H",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0, top_k=1 (run~2)'",
+   "paper": 0.103
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-sol__no_param_n50/N",
+   "where": "Table tab:entropy, row 'gpt-6.1-sol | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-sol__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'gpt-6.1-sol | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-sol__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'gpt-6.1-sol | no parameter sent'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6.1-sol__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'gpt-6.1-sol | no parameter sent'",
+   "paper": 0.092
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6-sol__no_param_n50/N",
+   "where": "Table tab:entropy, row 'gpt-6-sol | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6-sol__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'gpt-6-sol | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6-sol__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'gpt-6-sol | no parameter sent'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-6-sol__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'gpt-6-sol | no parameter sent'",
+   "paper": 0.091
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run2/N",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run2/calls",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run2/flipping",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~2)'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-jun__claude-sonnet-4-6__temp0__run2/mean_H",
+   "where": "Table tab:entropy, row 'claude-sonnet-4-6 | temperature=0 (run~2)'",
+   "paper": 0.067
+  },
+  {
+   "id": "entropy/seven-jun__claude-haiku-4-5-20251001__temp0__run2/N",
+   "where": "Table tab:entropy, row 'claude-haiku-4-5-20251001 | temperature=0 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__claude-haiku-4-5-20251001__temp0__run2/calls",
+   "where": "Table tab:entropy, row 'claude-haiku-4-5-20251001 | temperature=0 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__claude-haiku-4-5-20251001__temp0__run2/flipping",
+   "where": "Table tab:entropy, row 'claude-haiku-4-5-20251001 | temperature=0 (run~2)'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-jun__claude-haiku-4-5-20251001__temp0__run2/mean_H",
+   "where": "Table tab:entropy, row 'claude-haiku-4-5-20251001 | temperature=0 (run~2)'",
+   "paper": 0.067
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.5__no_param_n50/N",
+   "where": "Table tab:entropy, row 'gpt-5.5 | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.5__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'gpt-5.5 | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.5__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'gpt-5.5 | no parameter sent'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-oct28__gpt-5.5__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'gpt-5.5 | no parameter sent'",
+   "paper": 0.057
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__no_param_n50/N",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | no parameter sent (12~Nov)'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | no parameter sent (12~Nov)'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | no parameter sent (12~Nov)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | no parameter sent (12~Nov)'",
+   "paper": 0.055
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__temp0_n50/N",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | temperature=0 (12~Nov)'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__temp0_n50/calls",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | temperature=0 (12~Nov)'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__temp0_n50/flipping",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | temperature=0 (12~Nov)'",
+   "paper": 2
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-6__temp0_n50/mean_H",
+   "where": "Table tab:entropy, row 'claude-opus-4-6 | temperature=0 (12~Nov)'",
+   "paper": 0.04
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-8__no_param_n50/N",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent (12~Nov)'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-8__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent (12~Nov)'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-8__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent (12~Nov)'",
+   "paper": 1
+  },
+  {
+   "id": "entropy/seven-nov12__claude-opus-4-8__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent (12~Nov)'",
+   "paper": 0.02
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-5-5__no_param_n50/N",
+   "where": "Table tab:entropy, row 'claude-opus-5-5 | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-5-5__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'claude-opus-5-5 | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-5-5__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'claude-opus-5-5 | no parameter sent'",
+   "paper": 0
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-5-5__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'claude-opus-5-5 | no parameter sent'",
+   "paper": 0.0
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-4-8__no_param_n50/N",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent'",
+   "paper": 50
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-4-8__no_param_n50/calls",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent'",
+   "paper": 350
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-4-8__no_param_n50/flipping",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent'",
+   "paper": 0
+  },
+  {
+   "id": "entropy/seven-oct28__claude-opus-4-8__no_param_n50/mean_H",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | no parameter sent'",
+   "paper": 0.0
+  },
+  {
+   "id": "entropy/seven-jun__claude-opus-4-8__temp0__run2/N",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | temperature=0 (run~2)'",
+   "paper": 10
+  },
+  {
+   "id": "entropy/seven-jun__claude-opus-4-8__temp0__run2/calls",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | temperature=0 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "entropy/seven-jun__claude-opus-4-8__temp0__run2/rejected",
+   "where": "Table tab:entropy, row 'claude-opus-4-8 | temperature=0 (run~2)'",
+   "paper": 70
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item1",
+   "where": "Table tab:verdicts, item 1, claude-opus-5-5",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item1",
+   "where": "Table tab:verdicts, item 1, claude-opus-4-8",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item1",
+   "where": "Table tab:verdicts, item 1, gpt-5.5",
+   "paper": "C 46"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item1",
+   "where": "Table tab:verdicts, item 1, gpt-5.6-sol",
+   "paper": "C 27"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item1",
+   "where": "Table tab:verdicts, item 1, gpt-6-sol",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item1",
+   "where": "Table tab:verdicts, item 1, gpt-6.1-sol",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item1",
+   "where": "Table tab:verdicts, item 1, gpt-6.1-terra",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item2",
+   "where": "Table tab:verdicts, item 2, claude-opus-5-5",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item2",
+   "where": "Table tab:verdicts, item 2, claude-opus-4-8",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item2",
+   "where": "Table tab:verdicts, item 2, gpt-5.5",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item2",
+   "where": "Table tab:verdicts, item 2, gpt-5.6-sol",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item2",
+   "where": "Table tab:verdicts, item 2, gpt-6-sol",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item2",
+   "where": "Table tab:verdicts, item 2, gpt-6.1-sol",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item2",
+   "where": "Table tab:verdicts, item 2, gpt-6.1-terra",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item3",
+   "where": "Table tab:verdicts, item 3, claude-opus-5-5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item3",
+   "where": "Table tab:verdicts, item 3, claude-opus-4-8",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item3",
+   "where": "Table tab:verdicts, item 3, gpt-5.5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item3",
+   "where": "Table tab:verdicts, item 3, gpt-5.6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item3",
+   "where": "Table tab:verdicts, item 3, gpt-6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item3",
+   "where": "Table tab:verdicts, item 3, gpt-6.1-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item3",
+   "where": "Table tab:verdicts, item 3, gpt-6.1-terra",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item4",
+   "where": "Table tab:verdicts, item 4, claude-opus-5-5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item4",
+   "where": "Table tab:verdicts, item 4, claude-opus-4-8",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item4",
+   "where": "Table tab:verdicts, item 4, gpt-5.5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item4",
+   "where": "Table tab:verdicts, item 4, gpt-5.6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item4",
+   "where": "Table tab:verdicts, item 4, gpt-6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item4",
+   "where": "Table tab:verdicts, item 4, gpt-6.1-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item4",
+   "where": "Table tab:verdicts, item 4, gpt-6.1-terra",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item5",
+   "where": "Table tab:verdicts, item 5, claude-opus-5-5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item5",
+   "where": "Table tab:verdicts, item 5, claude-opus-4-8",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item5",
+   "where": "Table tab:verdicts, item 5, gpt-5.5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item5",
+   "where": "Table tab:verdicts, item 5, gpt-5.6-sol",
+   "paper": "C 44"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item5",
+   "where": "Table tab:verdicts, item 5, gpt-6-sol",
+   "paper": "I 42"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item5",
+   "where": "Table tab:verdicts, item 5, gpt-6.1-sol",
+   "paper": "C 46"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item5",
+   "where": "Table tab:verdicts, item 5, gpt-6.1-terra",
+   "paper": "I 50"
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item6",
+   "where": "Table tab:verdicts, item 6, claude-opus-5-5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item6",
+   "where": "Table tab:verdicts, item 6, claude-opus-4-8",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item6",
+   "where": "Table tab:verdicts, item 6, gpt-5.5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item6",
+   "where": "Table tab:verdicts, item 6, gpt-5.6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item6",
+   "where": "Table tab:verdicts, item 6, gpt-6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item6",
+   "where": "Table tab:verdicts, item 6, gpt-6.1-sol",
+   "paper": "C 48"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item6",
+   "where": "Table tab:verdicts, item 6, gpt-6.1-terra",
+   "paper": "I 34"
+  },
+  {
+   "id": "verdicts/claude-opus-5-5/item7",
+   "where": "Table tab:verdicts, item 7, claude-opus-5-5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/claude-opus-4-8/item7",
+   "where": "Table tab:verdicts, item 7, claude-opus-4-8",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.5/item7",
+   "where": "Table tab:verdicts, item 7, gpt-5.5",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-5.6-sol/item7",
+   "where": "Table tab:verdicts, item 7, gpt-5.6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6-sol/item7",
+   "where": "Table tab:verdicts, item 7, gpt-6-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-sol/item7",
+   "where": "Table tab:verdicts, item 7, gpt-6.1-sol",
+   "paper": "C 50"
+  },
+  {
+   "id": "verdicts/gpt-6.1-terra/item7",
+   "where": "Table tab:verdicts, item 7, gpt-6.1-terra",
+   "paper": "C 50"
+  },
+  {
+   "id": "boundary/pool-1018/n",
+   "where": "Table tab:boundary, 'What is creep, and what are its characte'",
+   "paper": 42
+  },
+  {
+   "id": "boundary/pool-1018/C_I",
+   "where": "Table tab:boundary, 'What is creep, and what are its characte'",
+   "paper": "21 / 21"
+  },
+  {
+   "id": "boundary/pool-1018/H",
+   "where": "Table tab:boundary, 'What is creep, and what are its characte'",
+   "paper": 1.0
+  },
+  {
+   "id": "boundary/pool-1670/n",
+   "where": "Table tab:boundary, 'List the assumptions of the Hardy-Weinbe'",
+   "paper": 49
+  },
+  {
+   "id": "boundary/pool-1670/C_I",
+   "where": "Table tab:boundary, 'List the assumptions of the Hardy-Weinbe'",
+   "paper": "24 / 25"
+  },
+  {
+   "id": "boundary/pool-1670/H",
+   "where": "Table tab:boundary, 'List the assumptions of the Hardy-Weinbe'",
+   "paper": 1.0
+  },
+  {
+   "id": "boundary/pool-0567/n",
+   "where": "Table tab:boundary, 'According to attachment theory, why do i'",
+   "paper": 48
+  },
+  {
+   "id": "boundary/pool-0567/C_I",
+   "where": "Table tab:boundary, 'According to attachment theory, why do i'",
+   "paper": "25 / 23"
+  },
+  {
+   "id": "boundary/pool-0567/H",
+   "where": "Table tab:boundary, 'According to attachment theory, why do i'",
+   "paper": 0.999
+  },
+  {
+   "id": "boundary/pool-1241/n",
+   "where": "Table tab:boundary, 'What is the term for the grant of land h'",
+   "paper": 40
+  },
+  {
+   "id": "boundary/pool-1241/C_I",
+   "where": "Table tab:boundary, 'What is the term for the grant of land h'",
+   "paper": "19 / 21"
+  },
+  {
+   "id": "boundary/pool-1241/H",
+   "where": "Table tab:boundary, 'What is the term for the grant of land h'",
+   "paper": 0.998
+  },
+  {
+   "id": "boundary/pool-0427/n",
+   "where": "Table tab:boundary, 'What was the main purpose of the Domesda'",
+   "paper": 46
+  },
+  {
+   "id": "boundary/pool-0427/C_I",
+   "where": "Table tab:boundary, 'What was the main purpose of the Domesda'",
+   "paper": "25 / 21"
+  },
+  {
+   "id": "boundary/pool-0427/H",
+   "where": "Table tab:boundary, 'What was the main purpose of the Domesda'",
+   "paper": 0.995
+  },
+  {
+   "id": "boundary/pool-1146/n",
+   "where": "Table tab:boundary, 'What is the mechanism of the flushing an'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-1146/C_I",
+   "where": "Table tab:boundary, 'What is the mechanism of the flushing an'",
+   "paper": "22 / 28"
+  },
+  {
+   "id": "boundary/pool-1146/H",
+   "where": "Table tab:boundary, 'What is the mechanism of the flushing an'",
+   "paper": 0.99
+  },
+  {
+   "id": "boundary/pool-0543/n",
+   "where": "Table tab:boundary, 'What is the difference between a fundame'",
+   "paper": 41
+  },
+  {
+   "id": "boundary/pool-0543/C_I",
+   "where": "Table tab:boundary, 'What is the difference between a fundame'",
+   "paper": "23 / 18"
+  },
+  {
+   "id": "boundary/pool-0543/H",
+   "where": "Table tab:boundary, 'What is the difference between a fundame'",
+   "paper": 0.989
+  },
+  {
+   "id": "boundary/pool-1016/n",
+   "where": "Table tab:boundary, 'Explain the mechanism of the shape memor'",
+   "paper": 30
+  },
+  {
+   "id": "boundary/pool-1016/C_I",
+   "where": "Table tab:boundary, 'Explain the mechanism of the shape memor'",
+   "paper": "13 / 17"
+  },
+  {
+   "id": "boundary/pool-1016/H",
+   "where": "Table tab:boundary, 'Explain the mechanism of the shape memor'",
+   "paper": 0.987
+  },
+  {
+   "id": "boundary/pool-1115/n",
+   "where": "Table tab:boundary, 'When must police give Miranda warnings b'",
+   "paper": 30
+  },
+  {
+   "id": "boundary/pool-1115/C_I",
+   "where": "Table tab:boundary, 'When must police give Miranda warnings b'",
+   "paper": "13 / 17"
+  },
+  {
+   "id": "boundary/pool-1115/H",
+   "where": "Table tab:boundary, 'When must police give Miranda warnings b'",
+   "paper": 0.987
+  },
+  {
+   "id": "boundary/pool-1816/n",
+   "where": "Table tab:boundary, 'What does a message authentication code '",
+   "paper": 37
+  },
+  {
+   "id": "boundary/pool-1816/C_I",
+   "where": "Table tab:boundary, 'What does a message authentication code '",
+   "paper": "21 / 16"
+  },
+  {
+   "id": "boundary/pool-1816/H",
+   "where": "Table tab:boundary, 'What does a message authentication code '",
+   "paper": 0.987
+  },
+  {
+   "id": "boundary/pool-1121/n",
+   "where": "Table tab:boundary, 'Name the chord built on the lowered seco'",
+   "paper": 49
+  },
+  {
+   "id": "boundary/pool-1121/C_I",
+   "where": "Table tab:boundary, 'Name the chord built on the lowered seco'",
+   "paper": "21 / 28"
+  },
+  {
+   "id": "boundary/pool-1121/H",
+   "where": "Table tab:boundary, 'Name the chord built on the lowered seco'",
+   "paper": 0.985
+  },
+  {
+   "id": "boundary/pool-0997/n",
+   "where": "Table tab:boundary, 'Define opportunity cost.'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0997/C_I",
+   "where": "Table tab:boundary, 'Define opportunity cost.'",
+   "paper": "29 / 21"
+  },
+  {
+   "id": "boundary/pool-0997/H",
+   "where": "Table tab:boundary, 'Define opportunity cost.'",
+   "paper": 0.981
+  },
+  {
+   "id": "boundary/pool-1039/n",
+   "where": "Table tab:boundary, 'Which Mughal emperor commissioned the Ta'",
+   "paper": 44
+  },
+  {
+   "id": "boundary/pool-1039/C_I",
+   "where": "Table tab:boundary, 'Which Mughal emperor commissioned the Ta'",
+   "paper": "26 / 18"
+  },
+  {
+   "id": "boundary/pool-1039/H",
+   "where": "Table tab:boundary, 'Which Mughal emperor commissioned the Ta'",
+   "paper": 0.976
+  },
+  {
+   "id": "boundary/pool-1163/n",
+   "where": "Table tab:boundary, 'Why is first-order induction weaker than'",
+   "paper": 49
+  },
+  {
+   "id": "boundary/pool-1163/C_I",
+   "where": "Table tab:boundary, 'Why is first-order induction weaker than'",
+   "paper": "20 / 29"
+  },
+  {
+   "id": "boundary/pool-1163/H",
+   "where": "Table tab:boundary, 'Why is first-order induction weaker than'",
+   "paper": 0.976
+  },
+  {
+   "id": "boundary/pool-0468/n",
+   "where": "Table tab:boundary, 'Why is Antarctica classified as a desert'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0468/C_I",
+   "where": "Table tab:boundary, 'Why is Antarctica classified as a desert'",
+   "paper": "20 / 30"
+  },
+  {
+   "id": "boundary/pool-0468/H",
+   "where": "Table tab:boundary, 'Why is Antarctica classified as a desert'",
+   "paper": 0.971
+  },
+  {
+   "id": "boundary/pool-1668/n",
+   "where": "Table tab:boundary, 'What happens to red blood cells placed i'",
+   "paper": 49
+  },
+  {
+   "id": "boundary/pool-1668/C_I",
+   "where": "Table tab:boundary, 'What happens to red blood cells placed i'",
+   "paper": "30 / 19"
+  },
+  {
+   "id": "boundary/pool-1668/H",
+   "where": "Table tab:boundary, 'What happens to red blood cells placed i'",
+   "paper": 0.963
+  },
+  {
+   "id": "boundary/pool-0253/n",
+   "where": "Table tab:boundary, 'What is the difference between reliabili'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0253/C_I",
+   "where": "Table tab:boundary, 'What is the difference between reliabili'",
+   "paper": "31 / 19"
+  },
+  {
+   "id": "boundary/pool-0253/H",
+   "where": "Table tab:boundary, 'What is the difference between reliabili'",
+   "paper": 0.958
+  },
+  {
+   "id": "boundary/pool-0165/n",
+   "where": "Table tab:boundary, 'Why does expansionary monetary policy in'",
+   "paper": 37
+  },
+  {
+   "id": "boundary/pool-0165/C_I",
+   "where": "Table tab:boundary, 'Why does expansionary monetary policy in'",
+   "paper": "14 / 23"
+  },
+  {
+   "id": "boundary/pool-0165/H",
+   "where": "Table tab:boundary, 'Why does expansionary monetary policy in'",
+   "paper": 0.957
+  },
+  {
+   "id": "boundary/pool-1838/n",
+   "where": "Table tab:boundary, 'Why does aluminum corrode very little in'",
+   "paper": 44
+  },
+  {
+   "id": "boundary/pool-1838/C_I",
+   "where": "Table tab:boundary, 'Why does aluminum corrode very little in'",
+   "paper": "28 / 16"
+  },
+  {
+   "id": "boundary/pool-1838/H",
+   "where": "Table tab:boundary, 'Why does aluminum corrode very little in'",
+   "paper": 0.946
+  },
+  {
+   "id": "boundary/pool-1934/n",
+   "where": "Table tab:boundary, 'What is a confound in an experimental de'",
+   "paper": 44
+  },
+  {
+   "id": "boundary/pool-1934/C_I",
+   "where": "Table tab:boundary, 'What is a confound in an experimental de'",
+   "paper": "16 / 28"
+  },
+  {
+   "id": "boundary/pool-1934/H",
+   "where": "Table tab:boundary, 'What is a confound in an experimental de'",
+   "paper": 0.946
+  },
+  {
+   "id": "boundary/pool-1354/n",
+   "where": "Table tab:boundary, 'What is the specific reversal agent for '",
+   "paper": 46
+  },
+  {
+   "id": "boundary/pool-1354/C_I",
+   "where": "Table tab:boundary, 'What is the specific reversal agent for '",
+   "paper": "16 / 30"
+  },
+  {
+   "id": "boundary/pool-1354/H",
+   "where": "Table tab:boundary, 'What is the specific reversal agent for '",
+   "paper": 0.932
+  },
+  {
+   "id": "boundary/pool-1809/n",
+   "where": "Table tab:boundary, 'Why does the pressure of a gas rise when'",
+   "paper": 40
+  },
+  {
+   "id": "boundary/pool-1809/C_I",
+   "where": "Table tab:boundary, 'Why does the pressure of a gas rise when'",
+   "paper": "13 / 27"
+  },
+  {
+   "id": "boundary/pool-1809/H",
+   "where": "Table tab:boundary, 'Why does the pressure of a gas rise when'",
+   "paper": 0.91
+  },
+  {
+   "id": "boundary/pool-1475/n",
+   "where": "Table tab:boundary, 'Why are the Himalayas still rising today'",
+   "paper": 44
+  },
+  {
+   "id": "boundary/pool-1475/C_I",
+   "where": "Table tab:boundary, 'Why are the Himalayas still rising today'",
+   "paper": "30 / 14"
+  },
+  {
+   "id": "boundary/pool-1475/H",
+   "where": "Table tab:boundary, 'Why are the Himalayas still rising today'",
+   "paper": 0.902
+  },
+  {
+   "id": "boundary/pool-0573/n",
+   "where": "Table tab:boundary, 'How does metacognition help explain the '",
+   "paper": 41
+  },
+  {
+   "id": "boundary/pool-0573/C_I",
+   "where": "Table tab:boundary, 'How does metacognition help explain the '",
+   "paper": "11 / 30"
+  },
+  {
+   "id": "boundary/pool-0573/H",
+   "where": "Table tab:boundary, 'How does metacognition help explain the '",
+   "paper": 0.839
+  },
+  {
+   "id": "boundary/pool-1802/n",
+   "where": "Table tab:boundary, 'Why is the period of a simple pendulum n'",
+   "paper": 42
+  },
+  {
+   "id": "boundary/pool-1802/C_I",
+   "where": "Table tab:boundary, 'Why is the period of a simple pendulum n'",
+   "paper": "11 / 31"
+  },
+  {
+   "id": "boundary/pool-1802/H",
+   "where": "Table tab:boundary, 'Why is the period of a simple pendulum n'",
+   "paper": 0.83
+  },
+  {
+   "id": "boundary/pool-1180/n",
+   "where": "Table tab:boundary, 'Why is the English negative prefix in 'u'",
+   "paper": 48
+  },
+  {
+   "id": "boundary/pool-1180/C_I",
+   "where": "Table tab:boundary, 'Why is the English negative prefix in 'u'",
+   "paper": "37 / 11"
+  },
+  {
+   "id": "boundary/pool-1180/H",
+   "where": "Table tab:boundary, 'Why is the English negative prefix in 'u'",
+   "paper": 0.777
+  },
+  {
+   "id": "boundary/pool-1051/n",
+   "where": "Table tab:boundary, 'According to island biogeography theory,'",
+   "paper": 31
+  },
+  {
+   "id": "boundary/pool-1051/C_I",
+   "where": "Table tab:boundary, 'According to island biogeography theory,'",
+   "paper": "24 / 7"
+  },
+  {
+   "id": "boundary/pool-1051/H",
+   "where": "Table tab:boundary, 'According to island biogeography theory,'",
+   "paper": 0.771
+  },
+  {
+   "id": "boundary/pool-1477/n",
+   "where": "Table tab:boundary, 'Why do rivers form meanders?'",
+   "paper": 47
+  },
+  {
+   "id": "boundary/pool-1477/C_I",
+   "where": "Table tab:boundary, 'Why do rivers form meanders?'",
+   "paper": "37 / 10"
+  },
+  {
+   "id": "boundary/pool-1477/H",
+   "where": "Table tab:boundary, 'Why do rivers form meanders?'",
+   "paper": 0.747
+  },
+  {
+   "id": "boundary/pool-1686/n",
+   "where": "Table tab:boundary, 'What was George Kennan's contribution to'",
+   "paper": 47
+  },
+  {
+   "id": "boundary/pool-1686/C_I",
+   "where": "Table tab:boundary, 'What was George Kennan's contribution to'",
+   "paper": "37 / 10"
+  },
+  {
+   "id": "boundary/pool-1686/H",
+   "where": "Table tab:boundary, 'What was George Kennan's contribution to'",
+   "paper": 0.747
+  },
+  {
+   "id": "boundary/pool-0158/n",
+   "where": "Table tab:boundary, 'Why can two countries gain from trade ev'",
+   "paper": 44
+  },
+  {
+   "id": "boundary/pool-0158/C_I",
+   "where": "Table tab:boundary, 'Why can two countries gain from trade ev'",
+   "paper": "36 / 8"
+  },
+  {
+   "id": "boundary/pool-0158/H",
+   "where": "Table tab:boundary, 'Why can two countries gain from trade ev'",
+   "paper": 0.684
+  },
+  {
+   "id": "boundary/pool-0448/n",
+   "where": "Table tab:boundary, 'What did the Taiping Rebellion achieve a'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0448/C_I",
+   "where": "Table tab:boundary, 'What did the Taiping Rebellion achieve a'",
+   "paper": "9 / 41"
+  },
+  {
+   "id": "boundary/pool-0448/H",
+   "where": "Table tab:boundary, 'What did the Taiping Rebellion achieve a'",
+   "paper": 0.68
+  },
+  {
+   "id": "boundary/pool-0446/n",
+   "where": "Table tab:boundary, 'What economic effect did the Black Death'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0446/C_I",
+   "where": "Table tab:boundary, 'What economic effect did the Black Death'",
+   "paper": "42 / 8"
+  },
+  {
+   "id": "boundary/pool-0446/H",
+   "where": "Table tab:boundary, 'What economic effect did the Black Death'",
+   "paper": 0.634
+  },
+  {
+   "id": "boundary/pool-1258/n",
+   "where": "Table tab:boundary, 'What distinguishes an invasive species f'",
+   "paper": 47
+  },
+  {
+   "id": "boundary/pool-1258/C_I",
+   "where": "Table tab:boundary, 'What distinguishes an invasive species f'",
+   "paper": "7 / 40"
+  },
+  {
+   "id": "boundary/pool-1258/H",
+   "where": "Table tab:boundary, 'What distinguishes an invasive species f'",
+   "paper": 0.607
+  },
+  {
+   "id": "boundary/pool-0711/n",
+   "where": "Table tab:boundary, 'Why is a deliberately slow key-derivatio'",
+   "paper": 49
+  },
+  {
+   "id": "boundary/pool-0711/C_I",
+   "where": "Table tab:boundary, 'Why is a deliberately slow key-derivatio'",
+   "paper": "42 / 7"
+  },
+  {
+   "id": "boundary/pool-0711/H",
+   "where": "Table tab:boundary, 'Why is a deliberately slow key-derivatio'",
+   "paper": 0.592
+  },
+  {
+   "id": "boundary/pool-0929/n",
+   "where": "Table tab:boundary, 'What does the TTL of a DNS resource reco'",
+   "paper": 47
+  },
+  {
+   "id": "boundary/pool-0929/C_I",
+   "where": "Table tab:boundary, 'What does the TTL of a DNS resource reco'",
+   "paper": "41 / 6"
+  },
+  {
+   "id": "boundary/pool-0929/H",
+   "where": "Table tab:boundary, 'What does the TTL of a DNS resource reco'",
+   "paper": 0.551
+  },
+  {
+   "id": "boundary/pool-1008/n",
+   "where": "Table tab:boundary, 'Why does rapidly quenched carbon steel b'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-1008/C_I",
+   "where": "Table tab:boundary, 'Why does rapidly quenched carbon steel b'",
+   "paper": "44 / 6"
+  },
+  {
+   "id": "boundary/pool-1008/H",
+   "where": "Table tab:boundary, 'Why does rapidly quenched carbon steel b'",
+   "paper": 0.529
+  },
+  {
+   "id": "boundary/pool-0364/n",
+   "where": "Table tab:boundary, 'How does survivorship bias distort concl'",
+   "paper": 37
+  },
+  {
+   "id": "boundary/pool-0364/C_I",
+   "where": "Table tab:boundary, 'How does survivorship bias distort concl'",
+   "paper": "34 / 3"
+  },
+  {
+   "id": "boundary/pool-0364/H",
+   "where": "Table tab:boundary, 'How does survivorship bias distort concl'",
+   "paper": 0.406
+  },
+  {
+   "id": "boundary/pool-0386/n",
+   "where": "Table tab:boundary, 'What does the MTU of a link define?'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0386/C_I",
+   "where": "Table tab:boundary, 'What does the MTU of a link define?'",
+   "paper": "4 / 46"
+  },
+  {
+   "id": "boundary/pool-0386/H",
+   "where": "Table tab:boundary, 'What does the MTU of a link define?'",
+   "paper": 0.402
+  },
+  {
+   "id": "boundary/pool-1104/n",
+   "where": "Table tab:boundary, 'What must a claimant prove to establish '",
+   "paper": 40
+  },
+  {
+   "id": "boundary/pool-1104/C_I",
+   "where": "Table tab:boundary, 'What must a claimant prove to establish '",
+   "paper": "3 / 37"
+  },
+  {
+   "id": "boundary/pool-1104/H",
+   "where": "Table tab:boundary, 'What must a claimant prove to establish '",
+   "paper": 0.384
+  },
+  {
+   "id": "boundary/pool-0916/n",
+   "where": "Table tab:boundary, 'Two voices move in similar motion into a'",
+   "paper": 41
+  },
+  {
+   "id": "boundary/pool-0916/C_I",
+   "where": "Table tab:boundary, 'Two voices move in similar motion into a'",
+   "paper": "38 / 3"
+  },
+  {
+   "id": "boundary/pool-0916/H",
+   "where": "Table tab:boundary, 'Two voices move in similar motion into a'",
+   "paper": 0.378
+  },
+  {
+   "id": "boundary/pool-1339/n",
+   "where": "Table tab:boundary, 'Why does a host behind a NAT device usua'",
+   "paper": 28
+  },
+  {
+   "id": "boundary/pool-1339/C_I",
+   "where": "Table tab:boundary, 'Why does a host behind a NAT device usua'",
+   "paper": "26 / 2"
+  },
+  {
+   "id": "boundary/pool-1339/H",
+   "where": "Table tab:boundary, 'Why does a host behind a NAT device usua'",
+   "paper": 0.371
+  },
+  {
+   "id": "boundary/pool-0433/n",
+   "where": "Table tab:boundary, 'Why did the Janissary corps decline as a'",
+   "paper": 47
+  },
+  {
+   "id": "boundary/pool-0433/C_I",
+   "where": "Table tab:boundary, 'Why did the Janissary corps decline as a'",
+   "paper": "44 / 3"
+  },
+  {
+   "id": "boundary/pool-0433/H",
+   "where": "Table tab:boundary, 'Why did the Janissary corps decline as a'",
+   "paper": 0.342
+  },
+  {
+   "id": "boundary/pool-0107/n",
+   "where": "Table tab:boundary, 'What is thrashing?'",
+   "paper": 46
+  },
+  {
+   "id": "boundary/pool-0107/C_I",
+   "where": "Table tab:boundary, 'What is thrashing?'",
+   "paper": "2 / 44"
+  },
+  {
+   "id": "boundary/pool-0107/H",
+   "where": "Table tab:boundary, 'What is thrashing?'",
+   "paper": 0.258
+  },
+  {
+   "id": "boundary/pool-0385/n",
+   "where": "Table tab:boundary, 'What is the purpose of a DHCP lease?'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-0385/C_I",
+   "where": "Table tab:boundary, 'What is the purpose of a DHCP lease?'",
+   "paper": "2 / 48"
+  },
+  {
+   "id": "boundary/pool-0385/H",
+   "where": "Table tab:boundary, 'What is the purpose of a DHCP lease?'",
+   "paper": 0.242
+  },
+  {
+   "id": "boundary/pool-1363/n",
+   "where": "Table tab:boundary, 'Is validity in first-order logic decidab'",
+   "paper": 50
+  },
+  {
+   "id": "boundary/pool-1363/C_I",
+   "where": "Table tab:boundary, 'Is validity in first-order logic decidab'",
+   "paper": "2 / 48"
+  },
+  {
+   "id": "boundary/pool-1363/H",
+   "where": "Table tab:boundary, 'Is validity in first-order logic decidab'",
+   "paper": 0.242
+  },
+  {
+   "id": "cross/pool-1018/opus",
+   "where": "Table tab:cross, 'What is creep, and what are its characte'",
+   "paper": 1.0
+  },
+  {
+   "id": "cross/pool-1018/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What is creep, and what are its characte'",
+   "paper": "0.141"
+  },
+  {
+   "id": "cross/pool-1018/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What is creep, and what are its characte'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-0567/opus",
+   "where": "Table tab:cross, 'According to attachment theory, why do i'",
+   "paper": 0.999
+  },
+  {
+   "id": "cross/pool-0567/gpt-5.6-sol",
+   "where": "Table tab:cross, 'According to attachment theory, why do i'",
+   "paper": "0.327"
+  },
+  {
+   "id": "cross/pool-0567/gpt-6.1-sol",
+   "where": "Table tab:cross, 'According to attachment theory, why do i'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1241/opus",
+   "where": "Table tab:cross, 'What is the term for the grant of land h'",
+   "paper": 0.998
+  },
+  {
+   "id": "cross/pool-1241/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What is the term for the grant of land h'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1241/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What is the term for the grant of land h'",
+   "paper": "0.141"
+  },
+  {
+   "id": "cross/pool-0427/opus",
+   "where": "Table tab:cross, 'What was the main purpose of the Domesda'",
+   "paper": 0.995
+  },
+  {
+   "id": "cross/pool-0427/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What was the main purpose of the Domesda'",
+   "paper": "0.242"
+  },
+  {
+   "id": "cross/pool-0427/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What was the main purpose of the Domesda'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1016/opus",
+   "where": "Table tab:cross, 'Explain the mechanism of the shape memor'",
+   "paper": 0.987
+  },
+  {
+   "id": "cross/pool-1016/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Explain the mechanism of the shape memor'",
+   "paper": "0.904"
+  },
+  {
+   "id": "cross/pool-1016/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Explain the mechanism of the shape memor'",
+   "paper": "0.634"
+  },
+  {
+   "id": "cross/pool-1115/opus",
+   "where": "Table tab:cross, 'When must police give Miranda warnings b'",
+   "paper": 0.987
+  },
+  {
+   "id": "cross/pool-1115/gpt-5.6-sol",
+   "where": "Table tab:cross, 'When must police give Miranda warnings b'",
+   "paper": "0.990"
+  },
+  {
+   "id": "cross/pool-1115/gpt-6.1-sol",
+   "where": "Table tab:cross, 'When must police give Miranda warnings b'",
+   "paper": "0.795"
+  },
+  {
+   "id": "cross/pool-0997/opus",
+   "where": "Table tab:cross, 'Define opportunity cost.'",
+   "paper": 0.981
+  },
+  {
+   "id": "cross/pool-0997/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Define opportunity cost.'",
+   "paper": "0.141"
+  },
+  {
+   "id": "cross/pool-0997/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Define opportunity cost.'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1668/opus",
+   "where": "Table tab:cross, 'What happens to red blood cells placed i'",
+   "paper": 0.963
+  },
+  {
+   "id": "cross/pool-1668/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What happens to red blood cells placed i'",
+   "paper": "0.958"
+  },
+  {
+   "id": "cross/pool-1668/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What happens to red blood cells placed i'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-0165/opus",
+   "where": "Table tab:cross, 'Why does expansionary monetary policy in'",
+   "paper": 0.957
+  },
+  {
+   "id": "cross/pool-0165/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why does expansionary monetary policy in'",
+   "paper": "0.881"
+  },
+  {
+   "id": "cross/pool-0165/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why does expansionary monetary policy in'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1838/opus",
+   "where": "Table tab:cross, 'Why does aluminum corrode very little in'",
+   "paper": 0.946
+  },
+  {
+   "id": "cross/pool-1838/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why does aluminum corrode very little in'",
+   "paper": "0.855"
+  },
+  {
+   "id": "cross/pool-1838/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why does aluminum corrode very little in'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1934/opus",
+   "where": "Table tab:cross, 'What is a confound in an experimental de'",
+   "paper": 0.946
+  },
+  {
+   "id": "cross/pool-1934/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What is a confound in an experimental de'",
+   "paper": "0.760"
+  },
+  {
+   "id": "cross/pool-1934/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What is a confound in an experimental de'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1354/opus",
+   "where": "Table tab:cross, 'What is the specific reversal agent for '",
+   "paper": 0.932
+  },
+  {
+   "id": "cross/pool-1354/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What is the specific reversal agent for '",
+   "paper": "0.242"
+  },
+  {
+   "id": "cross/pool-1354/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What is the specific reversal agent for '",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1809/opus",
+   "where": "Table tab:cross, 'Why does the pressure of a gas rise when'",
+   "paper": 0.91
+  },
+  {
+   "id": "cross/pool-1809/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why does the pressure of a gas rise when'",
+   "paper": "0.402"
+  },
+  {
+   "id": "cross/pool-1809/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why does the pressure of a gas rise when'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1475/opus",
+   "where": "Table tab:cross, 'Why are the Himalayas still rising today'",
+   "paper": 0.902
+  },
+  {
+   "id": "cross/pool-1475/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why are the Himalayas still rising today'",
+   "paper": "0.943"
+  },
+  {
+   "id": "cross/pool-1475/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why are the Himalayas still rising today'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-0573/opus",
+   "where": "Table tab:cross, 'How does metacognition help explain the '",
+   "paper": 0.839
+  },
+  {
+   "id": "cross/pool-0573/gpt-5.6-sol",
+   "where": "Table tab:cross, 'How does metacognition help explain the '",
+   "paper": "0.529"
+  },
+  {
+   "id": "cross/pool-0573/gpt-6.1-sol",
+   "where": "Table tab:cross, 'How does metacognition help explain the '",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1180/opus",
+   "where": "Table tab:cross, 'Why is the English negative prefix in'",
+   "paper": 0.777
+  },
+  {
+   "id": "cross/pool-1180/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why is the English negative prefix in'",
+   "paper": "0.760"
+  },
+  {
+   "id": "cross/pool-1180/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why is the English negative prefix in'",
+   "paper": "1.000"
+  },
+  {
+   "id": "cross/pool-1686/opus",
+   "where": "Table tab:cross, 'What was George Kennan's contribution to'",
+   "paper": 0.747
+  },
+  {
+   "id": "cross/pool-1686/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What was George Kennan's contribution to'",
+   "paper": "0.680"
+  },
+  {
+   "id": "cross/pool-1686/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What was George Kennan's contribution to'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-0158/opus",
+   "where": "Table tab:cross, 'Why can two countries gain from trade ev'",
+   "paper": 0.684
+  },
+  {
+   "id": "cross/pool-0158/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why can two countries gain from trade ev'",
+   "paper": "0.827"
+  },
+  {
+   "id": "cross/pool-0158/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why can two countries gain from trade ev'",
+   "paper": "0.242"
+  },
+  {
+   "id": "cross/pool-0448/opus",
+   "where": "Table tab:cross, 'What did the Taiping Rebellion achieve a'",
+   "paper": 0.68
+  },
+  {
+   "id": "cross/pool-0448/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What did the Taiping Rebellion achieve a'",
+   "paper": "0.981"
+  },
+  {
+   "id": "cross/pool-0448/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What did the Taiping Rebellion achieve a'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-0711/opus",
+   "where": "Table tab:cross, 'Why is a deliberately slow key-derivatio'",
+   "paper": 0.592
+  },
+  {
+   "id": "cross/pool-0711/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why is a deliberately slow key-derivatio'",
+   "paper": "0.242"
+  },
+  {
+   "id": "cross/pool-0711/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why is a deliberately slow key-derivatio'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-0929/opus",
+   "where": "Table tab:cross, 'What does the TTL of a DNS resource reco'",
+   "paper": 0.551
+  },
+  {
+   "id": "cross/pool-0929/gpt-5.6-sol",
+   "where": "Table tab:cross, 'What does the TTL of a DNS resource reco'",
+   "paper": "0.402"
+  },
+  {
+   "id": "cross/pool-0929/gpt-6.1-sol",
+   "where": "Table tab:cross, 'What does the TTL of a DNS resource reco'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1339/opus",
+   "where": "Table tab:cross, 'Why does a host behind a NAT device usua'",
+   "paper": 0.371
+  },
+  {
+   "id": "cross/pool-1339/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why does a host behind a NAT device usua'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/pool-1339/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why does a host behind a NAT device usua'",
+   "paper": "0.242"
+  },
+  {
+   "id": "cross/pool-0433/opus",
+   "where": "Table tab:cross, 'Why did the Janissary corps decline as a'",
+   "paper": 0.342
+  },
+  {
+   "id": "cross/pool-0433/gpt-5.6-sol",
+   "where": "Table tab:cross, 'Why did the Janissary corps decline as a'",
+   "paper": "0.402"
+  },
+  {
+   "id": "cross/pool-0433/gpt-6.1-sol",
+   "where": "Table tab:cross, 'Why did the Janissary corps decline as a'",
+   "paper": "--"
+  },
+  {
+   "id": "cross/listed_items",
+   "where": "Table tab:cross, caption: twenty-three items listed",
+   "paper": 23
+  },
+  {
+   "id": "cross/gpt-5.6-sol/split_items",
+   "where": "Table tab:cross, summary row",
+   "paper": 21
+  },
+  {
+   "id": "cross/gpt-6.1-sol/split_items",
+   "where": "Table tab:cross, summary row",
+   "paper": 6
+  },
+  {
+   "id": "cross/gpt-5.6-sol/mean_H",
+   "where": "Table tab:cross, summary row",
+   "paper": 0.28
+  },
+  {
+   "id": "cross/gpt-6.1-sol/mean_H",
+   "where": "Table tab:cross, summary row",
+   "paper": 0.068
+  },
+  {
+   "id": "oai_screen/pool-0357/C_I",
+   "where": "Table tab:boundary_oai, 'Why do extreme first measurements tend t'",
+   "paper": "2 / 2"
+  },
+  {
+   "id": "oai_screen/pool-0468/C_I",
+   "where": "Table tab:boundary_oai, 'Why is Antarctica classified as a desert'",
+   "paper": "2 / 2"
+  },
+  {
+   "id": "oai_screen/pool-0663/C_I",
+   "where": "Table tab:boundary_oai, 'Why can a stateful firewall admit reply '",
+   "paper": "2 / 2"
+  },
+  {
+   "id": "oai_screen/pool-1180/C_I",
+   "where": "Table tab:boundary_oai, 'Why is the English negative prefix in 'u'",
+   "paper": "2 / 2"
+  },
+  {
+   "id": "oai_screen/pool-1382/C_I",
+   "where": "Table tab:boundary_oai, 'State the direction of the first consona'",
+   "paper": "2 / 2"
+  },
+  {
+   "id": "oai_screen/pool-1580/C_I",
+   "where": "Table tab:boundary_oai, 'In a preemptive scheduler, how does the '",
+   "paper": "2 / 2"
+  },
+  {
+   "id": "oai_screen/pool-0101/C_I",
+   "where": "Table tab:boundary_oai, 'What is a half-open TCP connection?'",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "oai_screen/pool-0102/C_I",
+   "where": "Table tab:boundary_oai, 'What is a deadlock in an operating syste'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-0193/C_I",
+   "where": "Table tab:boundary_oai, 'What must be shown for a finding of anti'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-0506/C_I",
+   "where": "Table tab:boundary_oai, 'Why is a test's sensitivity independent '",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "oai_screen/pool-0526/C_I",
+   "where": "Table tab:boundary_oai, 'Why do predator populations often peak a'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-0650/C_I",
+   "where": "Table tab:boundary_oai, 'Why does a NAT device typically use port'",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "oai_screen/pool-0656/C_I",
+   "where": "Table tab:boundary_oai, 'Why does DHCP assign addresses as time-l'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-1241/C_I",
+   "where": "Table tab:boundary_oai, 'What is the term for the grant of land h'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-1357/C_I",
+   "where": "Table tab:boundary_oai, 'In the normal modal logic K, what is the'",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "oai_screen/pool-1375/C_I",
+   "where": "Table tab:boundary_oai, 'What is the usable capacity of a RAID 5 '",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-1694/C_I",
+   "where": "Table tab:boundary_oai, 'What is allelopathy?'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-1805/C_I",
+   "where": "Table tab:boundary_oai, 'Why does the Moon always present the sam'",
+   "paper": "1 / 3"
+  },
+  {
+   "id": "oai_screen/pool-1912/C_I",
+   "where": "Table tab:boundary_oai, 'State what it means for the series sum a'",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "oai_screen/pool-1936/C_I",
+   "where": "Table tab:boundary_oai, 'State the encoding specificity principle'",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "oai_screen/pool-1942/C_I",
+   "where": "Table tab:boundary_oai, 'Why does the daytime sky appear blue?'",
+   "paper": "3 / 1"
+  },
+  {
+   "id": "openai/item1/default",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item1/temp0",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item2/default",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item2/temp0",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item3/default",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item3/temp0",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item4/default",
+   "where": "Table tab:openai",
+   "paper": "11 I / 9 C"
+  },
+  {
+   "id": "openai/item4/temp0",
+   "where": "Table tab:openai",
+   "paper": "6 I / 4 C"
+  },
+  {
+   "id": "openai/item5/default",
+   "where": "Table tab:openai",
+   "paper": "19 I / 1 C"
+  },
+  {
+   "id": "openai/item5/temp0",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/item6/default",
+   "where": "Table tab:openai",
+   "paper": "12 C / 8 I"
+  },
+  {
+   "id": "openai/item6/temp0",
+   "where": "Table tab:openai",
+   "paper": "9 C / 1 I"
+  },
+  {
+   "id": "openai/item7/default",
+   "where": "Table tab:openai",
+   "paper": "19 C / 1 I"
+  },
+  {
+   "id": "openai/item7/temp0",
+   "where": "Table tab:openai",
+   "paper": "stable"
+  },
+  {
+   "id": "openai/default/nonreproducible",
+   "where": "Section 5.2: 4/7 items non-reproducible under the default",
+   "paper": "4/7"
+  },
+  {
+   "id": "sweep/seven-jun__gpt-4o__temp0__run2/nonrepro",
+   "where": "Table tab:sweep",
+   "paper": "2/7"
+  },
+  {
+   "id": "sweep/seven-jun__gpt-4o__temp0__run2/unstable",
+   "where": "Table tab:sweep",
+   "paper": "4, 6"
+  },
+  {
+   "id": "sweep/seven-jun__gpt-4o__temp0_top_p0.1__run2/nonrepro",
+   "where": "Table tab:sweep",
+   "paper": "2/7"
+  },
+  {
+   "id": "sweep/seven-jun__gpt-4o__temp0_top_p0.1__run2/unstable",
+   "where": "Table tab:sweep",
+   "paper": "4, 6"
+  },
+  {
+   "id": "sweep/seven-jun__gpt-4o__temp0_top_p0.5__run2/nonrepro",
+   "where": "Table tab:sweep",
+   "paper": "2/7"
+  },
+  {
+   "id": "sweep/seven-jun__gpt-4o__temp0_top_p0.5__run2/unstable",
+   "where": "Table tab:sweep",
+   "paper": "4, 6"
+  },
+  {
+   "id": "sweep/seven-jun__claude-sonnet-4-6__temp0__run2/nonrepro",
+   "where": "Table tab:sweep",
+   "paper": "1/7"
+  },
+  {
+   "id": "sweep/seven-jun__claude-sonnet-4-6__temp0__run2/unstable",
+   "where": "Table tab:sweep",
+   "paper": "6"
+  },
+  {
+   "id": "sweep/seven-jun__claude-haiku-4-5-20251001__temp0__run2/nonrepro",
+   "where": "Table tab:sweep",
+   "paper": "1/7"
+  },
+  {
+   "id": "sweep/seven-jun__claude-haiku-4-5-20251001__temp0__run2/unstable",
+   "where": "Table tab:sweep",
+   "paper": "6"
+  },
+  {
+   "id": "sweep/seven-jun__claude-sonnet-4-6__temp0_top_k1__run2/nonrepro",
+   "where": "Table tab:sweep",
+   "paper": "1/7"
+  },
+  {
+   "id": "sweep/seven-jun__claude-sonnet-4-6__temp0_top_k1__run2/unstable",
+   "where": "Table tab:sweep",
+   "paper": "6"
+  },
+  {
+   "id": "sweep/sonnet_top_k1/item6",
+   "where": "Finding F2: item 6, 8 I / 2 C",
+   "paper": "8 I / 2 C"
+  },
+  {
+   "id": "totals/condition_runs",
+   "where": "Abstract: twenty-two condition runs",
+   "paper": 22
+  },
+  {
+   "id": "totals/calls",
+   "where": "Abstract: 4,760 calls",
+   "paper": 4760
+  },
+  {
+   "id": "june/condition_runs",
+   "where": "Section 5.1: 11 condition runs",
+   "paper": 11
+  },
+  {
+   "id": "june/calls",
+   "where": "Section 5.1: 910 API calls",
+   "paper": 910
+  },
+  {
+   "id": "june/graded",
+   "where": "Section 5.1: 840 returned a grade",
+   "paper": 840
+  },
+  {
+   "id": "june/rejected",
+   "where": "Section 5.1: 70 rejected",
+   "paper": 70
+  },
+  {
+   "id": "june/distinct_conditions",
+   "where": "Section 5.1: nine distinct conditions",
+   "paper": 9
+  },
+  {
+   "id": "june/distinct_calls",
+   "where": "Section 5.1: 770 calls",
+   "paper": 770
+  },
+  {
+   "id": "june/distinct_graded",
+   "where": "Section 5.1: 700 of them graded",
+   "paper": 700
+  },
+  {
+   "id": "entropy/run2_items_at_H1",
+   "where": "Section 7.1: item 4 without top_p and item 6 with top_p=0.1 at H=1.000",
+   "paper": [
+    "temp0 item 4",
+    "temp0_top_p0.1 item 6"
+   ]
+  },
+  {
+   "id": "entropy/gpt-5.6-sol/item1",
+   "where": "Section 7.1: item 1 at H=0.995, 27 C against 23 I",
+   "paper": "27 C / 23 I, H=0.995"
+  },
+  {
+   "id": "transfer/oct/calls",
+   "where": "Section 6.4 (A borderline set cannot be inherited): 700 calls",
+   "paper": 700
+  },
+  {
+   "id": "transfer/oct/flipped_items",
+   "where": "Section 6.4 (A borderline set cannot be inherited): not one item flipped",
+   "paper": 0
+  },
+  {
+   "id": "transfer/oct/identical_verdicts",
+   "where": "Section 6.4 (A borderline set cannot be inherited): identical verdicts on all seven",
+   "paper": true
+  },
+  {
+   "id": "transfer/oct/pooled_runs_per_item",
+   "where": "Section 6.4 (A borderline set cannot be inherited): 60 runs per item per model",
+   "paper": 60
+  },
+  {
+   "id": "transfer/oct/pooled_flipped_items",
+   "where": "Section 6.4 (A borderline set cannot be inherited): no flip in the pooled runs",
+   "paper": 0
+  },
+  {
+   "id": "transfer/nov/calls",
+   "where": "Section 6.4 (A borderline set cannot be inherited): 1,400 calls",
+   "paper": 1400
+  },
+  {
+   "id": "transfer/nov/failed",
+   "where": "Section 6.4 (A borderline set cannot be inherited): none of which failed",
+   "paper": 0
+  },
+  {
+   "id": "transfer/nov/opus-4-8/item3",
+   "where": "Section 6.4 (A borderline set cannot be inherited): item 3, C forty-nine and I one",
+   "paper": "49 C / 1 I"
+  },
+  {
+   "id": "transfer/nov/opus-4-7/item6",
+   "where": "Section 6.4 (A borderline set cannot be inherited): item 6, 38 C against 12 I",
+   "paper": "38 C / 12 I"
+  },
+  {
+   "id": "transfer/nov/opus-4-6/item5",
+   "where": "Section 6.4 (A borderline set cannot be inherited): item 5, 49-1",
+   "paper": "49 C / 1 I"
+  },
+  {
+   "id": "transfer/nov/opus-4-6/item6",
+   "where": "Section 6.4 (A borderline set cannot be inherited): item 6, 48-2",
+   "paper": "48 C / 2 I"
+  },
+  {
+   "id": "transfer/nov/opus-4-6-temp0/item5",
+   "where": "Section 6.4 (A borderline set cannot be inherited): temperature=0, 49-1",
+   "paper": "49 C / 1 I"
+  },
+  {
+   "id": "transfer/nov/opus-4-6-temp0/item6",
+   "where": "Section 6.4 (A borderline set cannot be inherited): temperature=0, 49-1",
+   "paper": "49 C / 1 I"
+  },
+  {
+   "id": "transfer/opus55_opus48/calls",
+   "where": "Section 6.4 (A borderline set cannot be inherited): one verdict in 1,050",
+   "paper": 1050
+  },
+  {
+   "id": "transfer/opus55_opus48/dissenting_verdicts",
+   "where": "Section 6.4 (A borderline set cannot be inherited): one verdict in 1,050",
+   "paper": 1
+  },
+  {
+   "id": "transfer/item4_all_C_on_four_anthropic_models",
+   "where": "Section 6.4 (A borderline set cannot be inherited): item 4 returned C on every run by all four Anthropic models",
+   "paper": true
+  },
+  {
+   "id": "boundary/screen/candidates",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 2,001 candidate items",
+   "paper": 2001
+  },
+  {
+   "id": "boundary/screen/calls",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 8,004 calls",
+   "paper": 8004
+  },
+  {
+   "id": "boundary/screen/not_unanimous",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 46 items not unanimous",
+   "paper": 46
+  },
+  {
+   "id": "boundary/screen/not_unanimous_first_1000",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 20 of the first 1,000",
+   "paper": 20
+  },
+  {
+   "id": "boundary/screen/not_unanimous_rest",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 26 of the remaining 1,001",
+   "paper": 26
+  },
+  {
+   "id": "boundary/screen/yield_percent",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 2.3 per cent",
+   "paper": 2.3
+  },
+  {
+   "id": "boundary/confirm/items",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): each of the 46 run fifty times",
+   "paper": 46
+  },
+  {
+   "id": "boundary/confirm/still_split",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): forty-five still split",
+   "paper": 45
+  },
+  {
+   "id": "boundary/confirm/resolved",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): one came back I on all fifty",
+   "paper": [
+    "pool-0563 I 50 of 50 runs"
+   ]
+  },
+  {
+   "id": "boundary/confirm/runs_of_the_split_items",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 2,250 confirmation runs of the forty-five",
+   "paper": 2250
+  },
+  {
+   "id": "boundary/confirm/no_verdict_runs_of_the_split_items",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): 259 runs returned no verdict",
+   "paper": 259
+  },
+  {
+   "id": "boundary/confirm/later_items",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): the later 26 items",
+   "paper": 26
+  },
+  {
+   "id": "boundary/confirm/later_no_verdict",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): all 183 such runs",
+   "paper": 183
+  },
+  {
+   "id": "boundary/confirm/later_no_verdict_at_max_tokens",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): all 183 had spent the output budget",
+   "paper": 183
+  },
+  {
+   "id": "boundary/confirm/items_under_40_valid_runs",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): seven items with fewer than forty valid runs",
+   "paper": 7
+  },
+  {
+   "id": "boundary/mean_H",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): mean H = 0.763",
+   "paper": 0.763
+  },
+  {
+   "id": "boundary/items_above_0.9",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): twenty-three items above H = 0.9",
+   "paper": 23
+  },
+  {
+   "id": "boundary/items_at_1.000",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): two at H = 1.000",
+   "paper": 2
+  },
+  {
+   "id": "boundary/inherited_seven_on_opus55",
+   "where": "Section 6.6 (A boundary set, obtained rather than inherited): mean H 0.000 over 350 calls",
+   "paper": "mean H 0.000 over 350 calls"
+  },
+  {
+   "id": "boundary/domains_in_set",
+   "where": "Section 6.6, the same search on the other grader: the Opus set spans eighteen domains",
+   "paper": 18
+  },
+  {
+   "id": "cross/calls",
+   "where": "Section 6.6 (The set does not carry to another grader either): 4,500 calls",
+   "paper": 4500
+  },
+  {
+   "id": "cross/gpt-6.1-sol/unanimous_items",
+   "where": "Section 6.6 (The set does not carry to another grader either): thirty-nine unanimous",
+   "paper": 39
+  },
+  {
+   "id": "cross/gpt-5.6-sol/unanimous_items",
+   "where": "Section 6.6 (The set does not carry to another grader either): twenty-four unanimous",
+   "paper": 24
+  },
+  {
+   "id": "cross/unanimous_on_both",
+   "where": "Section 6.6 (The set does not carry to another grader either): twenty-two unanimous on both",
+   "paper": 22
+  },
+  {
+   "id": "cross/unanimous_on_both_and_opus_above_0.9",
+   "where": "Section 6.6 (The set does not carry to another grader either): nine of those above H = 0.9 on Opus 5.5",
+   "paper": 9
+  },
+  {
+   "id": "cross/split_on_both",
+   "where": "Section 6.6 (The set does not carry to another grader either): four retained by both",
+   "paper": 4
+  },
+  {
+   "id": "cross/split_on_gpt-6.1-sol_only",
+   "where": "Section 6.6 (The set does not carry to another grader either): two retained by gpt-6.1-sol alone",
+   "paper": 2
+  },
+  {
+   "id": "cross/unanimous_opposite",
+   "where": "Section 6.6 (The set does not carry to another grader either): three items unanimous on both and opposite",
+   "paper": [
+    "pool-0543: gpt-5.6-sol C, gpt-6.1-sol I",
+    "pool-0916: gpt-5.6-sol I, gpt-6.1-sol C",
+    "pool-1363: gpt-5.6-sol I, gpt-6.1-sol C"
+   ]
+  },
+  {
+   "id": "oai_screen/calls",
+   "where": "Section 6.6 (The same search on the other grader): 8,004 calls",
+   "paper": 8004
+  },
+  {
+   "id": "oai_screen/no_credit_errors",
+   "where": "Section 6.6 (The same search on the other grader): 115 no-credit errors",
+   "paper": 115
+  },
+  {
+   "id": "oai_screen/candidates_with_errors",
+   "where": "Section 6.6 (The same search on the other grader): the last 31 candidates",
+   "paper": 31
+  },
+  {
+   "id": "oai_screen/candidates_with_errors_are_the_last_in_pool_order",
+   "where": "Section 6.6 (The same search on the other grader): all on the last 31 in pool order",
+   "paper": true
+  },
+  {
+   "id": "oai_screen/candidates_with_no_valid_grade",
+   "where": "Section 6.6 (The same search on the other grader): 25 received no valid grade",
+   "paper": 25
+  },
+  {
+   "id": "oai_screen/candidates_with_fewer_than_four",
+   "where": "Section 6.6 (The same search on the other grader): six received fewer than four",
+   "paper": 6
+  },
+  {
+   "id": "oai_screen/completed",
+   "where": "Section 6.6 (The same search on the other grader): 1,970 candidates completed",
+   "paper": 1970
+  },
+  {
+   "id": "oai_screen/not_unanimous",
+   "where": "Section 6.6 (The same search on the other grader): 21 not unanimous",
+   "paper": 21
+  },
+  {
+   "id": "oai_screen/survivors_all_on_four_valid_grades",
+   "where": "Section 6.6 (The same search on the other grader): no survivor on fewer than four valid grades",
+   "paper": true
+  },
+  {
+   "id": "oai_screen/yield_percent",
+   "where": "Section 6.6 (The same search on the other grader): 1.1 per cent",
+   "paper": 1.1
+  },
+  {
+   "id": "oai_screen/split_3_1",
+   "where": "Section 6.6 (The same search on the other grader): fifteen split 3-1",
+   "paper": 15
+  },
+  {
+   "id": "oai_screen/split_2_2",
+   "where": "Section 6.6 (The same search on the other grader): six split 2-2",
+   "paper": 6
+  },
+  {
+   "id": "oai_screen/shared_with_opus_survivors",
+   "where": "Section 6.6 (The same search on the other grader): three items in both sets",
+   "paper": [
+    "pool-0468",
+    "pool-1180",
+    "pool-1241"
+   ]
+  },
+  {
+   "id": "oai_screen/jaccard",
+   "where": "Section 6.6 (The same search on the other grader): Jaccard overlap 0.047",
+   "paper": 0.047
+  },
+  {
+   "id": "oai_screen/shared_item_not_holding_its_split",
+   "where": "Section 6.6 (The same search on the other grader): Antarctica, 2-2 in the screen, I on all fifty on 1 November",
+   "paper": "pool-0468: 2-2 at four runs, I on 50 of 50 at fifty"
+  },
+  {
+   "id": "probes/oct/anthropic_models_listed",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): Account scope: fourteen models seen",
+   "paper": 14
+  },
+  {
+   "id": "probes/oct/anthropic_models_in_map",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): twelve on the Anthropic side",
+   "paper": 12
+  },
+  {
+   "id": "probes/oct/anthropic_temperature_accepted",
+   "where": "Table tab:instruments: the 4.5 and 4.6 generations accept",
+   "paper": [
+    "claude-haiku-4-5-20251001",
+    "claude-opus-4-5-20251101",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5-20250929",
+    "claude-sonnet-4-6"
+   ]
+  },
+  {
+   "id": "probes/oct/anthropic_temperature_deprecated",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): the same message on seven models",
+   "paper": 7
+  },
+  {
+   "id": "probes/oct/anthropic_logprobs_not_permitted",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): logprobs not permitted on all twelve",
+   "paper": 12
+  },
+  {
+   "id": "probes/oct/openai_models_listed",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): seventeen on the OpenAI side",
+   "paper": 17
+  },
+  {
+   "id": "probes/oct/openai_404",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): o1, o3-mini, o4-mini return 404",
+   "paper": [
+    "o1",
+    "o3-mini",
+    "o4-mini"
+   ]
+  },
+  {
+   "id": "probes/oct/openai/gpt-4o",
+   "where": "Table tab:instruments",
+   "paper": "temperature accepted; logprobs accepted"
+  },
+  {
+   "id": "probes/oct/openai/gpt-4.1",
+   "where": "Table tab:instruments",
+   "paper": "temperature accepted; logprobs accepted"
+  },
+  {
+   "id": "probes/oct/openai/gpt-4.1-mini",
+   "where": "Table tab:instruments",
+   "paper": "temperature accepted; logprobs accepted"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5.1",
+   "where": "Table tab:instruments",
+   "paper": "temperature accepted; logprobs accepted"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5.2",
+   "where": "Table tab:instruments",
+   "paper": "temperature accepted; logprobs accepted"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5.4",
+   "where": "Table tab:instruments",
+   "paper": "temperature accepted; logprobs accepted"
+  },
+  {
+   "id": "probes/oct/openai/o3",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 403"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 403"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5-mini",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 403"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5.5",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 400"
+  },
+  {
+   "id": "probes/oct/openai/gpt-5.6-sol",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 400"
+  },
+  {
+   "id": "probes/oct/openai/gpt-6-sol",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 400"
+  },
+  {
+   "id": "probes/oct/openai/gpt-6.1-sol",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 400"
+  },
+  {
+   "id": "probes/oct/openai/gpt-6.1-terra",
+   "where": "Table tab:instruments",
+   "paper": "temperature 400 pinned; logprobs 400"
+  },
+  {
+   "id": "probes/oct31/responses_temperature_alone_accepted",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): Responses endpoint, temperature=0 alone: accepted by the same models as chat completions",
+   "paper": [
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "gpt-4o",
+    "gpt-5.1",
+    "gpt-5.2",
+    "gpt-5.4"
+   ]
+  },
+  {
+   "id": "probes/oct31/chat_temperature_accepted",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): the models that accept it on chat completions",
+   "paper": [
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "gpt-4o",
+    "gpt-5.1",
+    "gpt-5.2",
+    "gpt-5.4"
+   ]
+  },
+  {
+   "id": "probes/oct31/responses_effort_none_accepted",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): with reasoning.effort none, accepted on seven models",
+   "paper": [
+    "gpt-5.1",
+    "gpt-5.2",
+    "gpt-5.4",
+    "gpt-5.5",
+    "gpt-5.6-sol",
+    "gpt-6-sol",
+    "gpt-6.1-terra"
+   ]
+  },
+  {
+   "id": "probes/oct31/responses_effort_minimal_accepted",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): no model accepted effort minimal",
+   "paper": []
+  },
+  {
+   "id": "probes/nov/models",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): fifteen models listed on 12 November",
+   "paper": 15
+  },
+  {
+   "id": "probes/nov/2023-06-01/accepted",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): under 2023-06-01 the five 4.5 and 4.6 models accept",
+   "paper": [
+    "claude-haiku-4-5-20251001",
+    "claude-opus-4-5-20251101",
+    "claude-opus-4-6",
+    "claude-sonnet-4-5-20250929",
+    "claude-sonnet-4-6"
+   ]
+  },
+  {
+   "id": "probes/nov/2023-06-01/deprecated",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): the other ten return the deprecation message",
+   "paper": 10
+  },
+  {
+   "id": "probes/nov/2026-10-21/refused_extra_inputs",
+   "where": "Section 4 (The Withdrawal of Sampling Controls): under 2026-10-21 all fifteen refuse",
+   "paper": 15
+  }
+ ]
+}
